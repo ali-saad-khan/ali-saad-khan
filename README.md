@@ -65,15 +65,50 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 | [Integrations: APIs & Connected Workflows](https://lnkd.in/dpfMNHTs) | n8n Academy | Oct 2026 |
 | [In Practice: AI, Testing & Best Practices](https://lnkd.in/dYj2ncZD) | n8n Academy | Oct 2026 |
 
+## 📦 Open source on npm
+
+<p>
+  <a href="https://www.npmjs.com/package/scroll-buddy"><img alt="npm" src="https://img.shields.io/npm/v/scroll-buddy?label=scroll-buddy&color=7FD9A8&labelColor=0B1511"></a>
+  <img alt="dependencies" src="https://img.shields.io/badge/dependencies-0-7FD9A8?labelColor=0B1511">
+  <img alt="types included" src="https://img.shields.io/badge/types-included-7FD9A8?labelColor=0B1511">
+  <img alt="license MIT" src="https://img.shields.io/badge/license-MIT-7FD9A8?labelColor=0B1511">
+</p>
+
+**[scroll-buddy](https://github.com/ali-saad-khan/scroll-buddy)**: a tiny mascot that crawls a zig-zag trace down your page as you scroll. It walks, climbs, waves when you pause, drops a trail and makes elements react as it passes. Zero dependencies (6.7 KB gzipped), accessible by default (reduced motion, `aria-hidden`), SSR-safe, TypeScript types, 16 tests. Works in React, Vue, Svelte, Astro or plain HTML.
+
+<p>
+  <img src="https://raw.githubusercontent.com/ali-saad-khan/scroll-buddy/main/docs/media/bit-in-action.gif" alt="Bit, a server bot mascot, crawling down a portfolio page" width="49%">
+  <img src="https://raw.githubusercontent.com/ali-saad-khan/scroll-buddy/main/docs/media/pip-in-action.gif" alt="Pip, a citrus mascot, rolling down a storefront" width="49%">
+</p>
+
+```bash
+npm install scroll-buddy
+```
+
+📖 [npm](https://www.npmjs.com/package/scroll-buddy) · 💻 [Source](https://github.com/ali-saad-khan/scroll-buddy) · 🧩 [Case study](https://saadconsulting.tech/projects/scroll-buddy-npm-package) · Live on my [portfolio](https://saadconsulting.tech) (scroll the home page)
+
+## 🛍 Shopify storefronts
+
+Four original custom Shopify themes with bespoke Liquid sections, interactive components and repeatable Admin API setup. Code and screenshots in [**shopify**](https://github.com/ali-saad-khan/shopify), case studies on my [portfolio](https://saadconsulting.tech/shopify).
+
+| Store | Highlight |
+|---|---|
+| **KAIROS**, editorial fashion | Shop-the-look hotspots, size quick-add cards |
+| **Tidemark**, mineral water | Build-your-case cart widget, interactive source journey |
+| **Arcline**, pickleball gear | Sticky tech chapters, surface slider, fit quiz |
+| **Pith**, zero-proof drinks | Canvas slice game, scroll-driven mascot (powered by scroll-buddy) |
+
 ## 🚀 Featured projects
 
 - [**fincore**](https://github.com/ali-saad-khan/fincore): double-entry wallet ledger API (Laravel, MySQL, Redis, PHPUnit)
 - [**my-store**](https://github.com/ali-saad-khan/my-store): e-commerce platform (Next.js, TypeScript, PostgreSQL, Playwright)
 - [**pulseboard**](https://github.com/ali-saad-khan/pulseboard): React + TypeScript analytics dashboard ([live demo](https://saadconsulting.tech/demos/pulseboard/))
 - [**devdesk-symfony**](https://github.com/ali-saad-khan/devdesk-symfony): Symfony / PHP application
+- [**scroll-buddy**](https://github.com/ali-saad-khan/scroll-buddy): npm package, a scroll-driven mascot for any website
+- [**shopify**](https://github.com/ali-saad-khan/shopify): four original custom Shopify storefronts
 
 ## 🛠 Stack
 
-`PHP` `Laravel` `Symfony` `MySQL` `PostgreSQL` `Redis` `React` `Next.js` `TypeScript` `Tailwind CSS` `Python` `WordPress` `Shopify` `n8n` `Ollama` `LangChain` `Claude Code` `MCP` `RAG` `Linux` `Nginx`
+`PHP` `Laravel` `Symfony` `MySQL` `PostgreSQL` `Redis` `React` `Next.js` `TypeScript` `Tailwind CSS` `Python` `WordPress` `Shopify` `Liquid` `npm` `n8n` `Ollama` `LangChain` `Claude Code` `MCP` `RAG` `Linux` `Nginx`
 
 Read more on [saadconsulting.tech](https://saadconsulting.tech/about).
