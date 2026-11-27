@@ -111,7 +111,7 @@ Four original custom Shopify themes with bespoke Liquid sections, interactive co
 - [**scroll-buddy**](https://github.com/ali-saad-khan/scroll-buddy): npm package, a scroll-driven mascot for any website
 - **Freelance Growth Engine** (private repo): Laravel 13 lead-generation and outreach system running 24/7 on a free-tier Oracle VM. It scans business sites for real problems (broken HTTPS, no mobile layout, very old pages), verifies a contact on the business's own domain, and sends reviewed, evidence-backed emails with compliance checks, send windows per market and hard spend caps. MySQL, queues, scheduler, Pest tests.
 - [**shopify**](https://github.com/ali-saad-khan/shopify): four original custom Shopify storefronts
-- [**jamaat-tracker-app**](https://github.com/ali-saad-khan/jamaat-tracker-app): offline-first mobile app (React Native, Expo, TypeScript, SQLite) for tracking daily prayers, with prayer-time reminders, streaks, Urdu RTL and dark mode
+- [**jamaat-tracker-app**](https://github.com/ali-saad-khan/jamaat-tracker-app): offline-first mobile app (React Native, Expo, TypeScript, SQLite) for tracking daily prayers, with prayer-time reminders, streaks, Urdu RTL and dark mode; signed Android APK on [Releases](https://github.com/ali-saad-khan/jamaat-tracker-app/releases/latest)
 
 ## 🛠 Stack
 
