@@ -87,6 +87,10 @@ npm install scroll-buddy
 
 📖 [npm](https://www.npmjs.com/package/scroll-buddy) · 💻 [Source](https://github.com/ali-saad-khan/scroll-buddy) · 🧩 [Case study](https://saadconsulting.tech/projects/scroll-buddy-npm-package) · Live on my [portfolio](https://saadconsulting.tech) (scroll the home page)
 
+## 🤝 Open source contributions
+
+- **[wwebjs/whatsapp-web.js #202001](https://github.com/wwebjs/whatsapp-web.js/pull/202001)** (open): `feat(poll): add hideVoterNames option for anonymous group polls`. Adds support for WhatsApp's anonymous (voter-hiding) group polls to the Node.js WhatsApp Web library: new option, typings, example and received-poll flag. Found by reading WhatsApp Web's poll message code, and used in production to post a daily anonymous poll.
+
 ## 🛍 Shopify storefronts
 
 Four original custom Shopify themes with bespoke Liquid sections, interactive components and repeatable Admin API setup. Code and screenshots in [**shopify**](https://github.com/ali-saad-khan/shopify), case studies on my [portfolio](https://saadconsulting.tech/shopify).
@@ -105,6 +109,7 @@ Four original custom Shopify themes with bespoke Liquid sections, interactive co
 - [**pulseboard**](https://github.com/ali-saad-khan/pulseboard): React + TypeScript analytics dashboard ([live demo](https://saadconsulting.tech/demos/pulseboard/))
 - [**devdesk-symfony**](https://github.com/ali-saad-khan/devdesk-symfony): Symfony / PHP application
 - [**scroll-buddy**](https://github.com/ali-saad-khan/scroll-buddy): npm package, a scroll-driven mascot for any website
+- **Freelance Growth Engine** (private repo): Laravel 12 lead-generation and outreach system running 24/7 on a free-tier Oracle VM. It scans business sites for real problems (broken HTTPS, no mobile layout, very old pages), verifies a contact on the business's own domain, and sends reviewed, evidence-backed emails with compliance checks, send windows per market and hard spend caps. MySQL, queues, scheduler, Pest tests.
 - [**shopify**](https://github.com/ali-saad-khan/shopify): four original custom Shopify storefronts
 
 ## 🛠 Stack
