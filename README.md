@@ -11,6 +11,8 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 
 **[versereel](https://github.com/ali-saad-khan/versereel)**: turn poems and quotes into calm text-only Shorts with original, royalty-free ambient music that is synthesised from scratch. Handles Urdu Nastaliq and other right-to-left scripts. Ships as a CLI, Python API, MCP server and Claude Code skill.
 
+**[oauth-token-doctor](https://github.com/ali-saad-khan/oauth-token-doctor)**: a Claude Code skill and checker for Google OAuth refresh tokens that die after 7 days (`invalid_grant`): publish the app, re-authorize, move the token to your server.
+
 ## 🎓 Certifications
 
 24 verified certificates (20 from FreeAcademy.ai, 4 from n8n Academy), each with a public verification link. Full details on my [portfolio certifications page](https://saadconsulting.tech/certifications).
