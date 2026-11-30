@@ -7,6 +7,10 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 
 🌐 [Portfolio](https://saadconsulting.tech) · 💼 [LinkedIn](https://www.linkedin.com/in/saad-ali-khan-01976124a/) · ✉️ saadalikhan0210@gmail.com
 
+## 🧰 Open source
+
+**[versereel](https://github.com/ali-saad-khan/versereel)**: turn poems and quotes into calm text-only Shorts with original, royalty-free ambient music that is synthesised from scratch. Handles Urdu Nastaliq and other right-to-left scripts. Ships as a CLI, Python API, MCP server and Claude Code skill.
+
 ## 🎓 Certifications
 
 24 verified certificates (20 from FreeAcademy.ai, 4 from n8n Academy), each with a public verification link. Full details on my [portfolio certifications page](https://saadconsulting.tech/certifications).
