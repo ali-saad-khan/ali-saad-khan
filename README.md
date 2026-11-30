@@ -118,6 +118,7 @@ Four original custom Shopify themes with bespoke Liquid sections, interactive co
 - **Freelance Growth Engine** (private repo): Laravel 13 lead-generation and outreach system running 24/7 on a free-tier Oracle VM. It scans business sites for real problems (broken HTTPS, no mobile layout, very old pages), verifies a contact on the business's own domain, and sends reviewed, evidence-backed emails with compliance checks, send windows per market and hard spend caps. MySQL, queues, scheduler, Pest tests.
 - [**shopify**](https://github.com/ali-saad-khan/shopify): four original custom Shopify storefronts
 - [**jamaat-tracker-app**](https://github.com/ali-saad-khan/jamaat-tracker-app): offline-first mobile app (React Native, Expo, TypeScript, SQLite) for tracking daily prayers, with prayer-time reminders, streaks, Urdu RTL and dark mode; signed Android APK on [Releases](https://github.com/ali-saad-khan/jamaat-tracker-app/releases/latest)
+- [**taskflow-fullstack**](https://github.com/ali-saad-khan/taskflow-fullstack): Laravel 12 API, React 19 web app and a React Native (Expo) Android app with an offline write queue; 66 mobile tests and a live-API contract check in CI; signed APK on [Releases](https://github.com/ali-saad-khan/taskflow-fullstack/releases/tag/mobile-v1.0.0)
 
 ## 🛠 Stack
 
