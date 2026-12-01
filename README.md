@@ -122,6 +122,16 @@ Four original custom Shopify themes with bespoke Liquid sections, interactive co
 
 ## 🛠 Stack
 
-`PHP` `Laravel` `Symfony` `MySQL` `PostgreSQL` `Redis` `React` `Next.js` `React Native` `Expo` `TypeScript` `Tailwind CSS` `Python` `WordPress` `Shopify` `Liquid` `npm` `n8n` `Ollama` `LangChain` `Claude Code` `MCP` `RAG` `Linux` `Nginx`
+**Backend:** `PHP` `Laravel` `Symfony` `Node.js` `Fastify` `BullMQ` `Prisma` `Zod` `REST APIs` `OAuth2 (Passport)` `Feature flags` `Audit logging` `Queues & schedulers` `Stripe` `Paymob` `Webhooks` `Python` `FastAPI`
+**Data:** `MySQL` `PostgreSQL` `Supabase` `pgvector` `Redis`
+**Front end:** `React` `Next.js` `TypeScript` `Tailwind CSS` `Material UI` `Redux Saga` `Formik & Yup` `RTL layouts` `React Native` `Expo`
+**AI:** `RAG` `Embeddings & vector search` `LLM APIs & structured output` `Guardrails & fact-checking` `Hugging Face Transformers` `LoRA / QLoRA fine-tuning` `MCP servers` `Claude Code skills` `n8n` `Ollama` `LangChain`
+**Real time:** `WebRTC (LiveKit)` `Supabase Realtime & RLS`
+**Testing & ops:** `PHPUnit` `Pest` `Jest` `Vitest` `Playwright` `GitHub Actions` `Docker` `Linux` `Nginx` `Sentry` `Telescope & Pulse`
+**CMS & e-commerce:** `WordPress` `WooCommerce` `Shopify (Liquid)`
+
+### Skills from private company work
+
+Code from my day job is confidential, so there are no links here, but it is where I built: a retrieval-augmented (RAG) chatbot with embeddings, pgvector retrieval, answer guardrails and a fact-check step; LoRA and QLoRA fine-tuning experiments; a production Laravel 12 backend (OAuth2, feature flags, audit logging, queues, payments, observability); a Next.js front end with Redux Saga and right-to-left support; and a TypeScript prototype of an AI monitor for Microsoft Teams.
 
 Read more on [saadconsulting.tech](https://saadconsulting.tech/about).
