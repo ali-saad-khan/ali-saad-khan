@@ -9,7 +9,7 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 
 ## 🧰 Open source
 
-**[versereel](https://github.com/ali-saad-khan/versereel)**: turn poems and quotes into calm text-only Shorts with original, royalty-free ambient music that is synthesised from scratch. Handles Urdu Nastaliq and other right-to-left scripts. Ships as a CLI, Python API, MCP server and Claude Code skill.
+**[versereel](https://github.com/ali-saad-khan/versereel)**: turn poems and quotes into calm text-only Shorts with original, royalty-free ambient music that is synthesised from scratch. Handles Urdu Nastaliq and other right-to-left scripts. Ships as a CLI, Python API, MCP server and Claude Code skill. Listed in the [Awesome MCP Servers directory](https://mcpservers.org/servers/ali-saad-khan/versereel) and on PyPI.
 
 **[oauth-token-doctor](https://github.com/ali-saad-khan/oauth-token-doctor)**: a Claude Code skill and checker for Google OAuth refresh tokens that die after 7 days (`invalid_grant`): publish the app, re-authorize, move the token to your server.
 
