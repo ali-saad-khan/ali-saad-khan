@@ -9,6 +9,8 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 
 ## 🧰 Open source
 
+**[mcp-ship-check](https://github.com/ali-saad-khan/mcp-ship-check)**: a pre-flight checker for MCP servers. One command reports missing tool annotations, untested tools, packaging gaps, committed secrets and, with a live stdio handshake, how the real server behaves, plus the Glama build spec that works. Dependency-free CLI, MCP server and Claude Code skill; on [PyPI](https://pypi.org/project/mcp-ship-check/).
+
 **[versereel](https://github.com/ali-saad-khan/versereel)**: turn poems and quotes into calm text-only Shorts with original, royalty-free ambient music that is synthesised from scratch. Handles Urdu Nastaliq and other right-to-left scripts. Ships as a CLI, Python API, MCP server and Claude Code skill. Listed in the [Awesome MCP Servers directory](https://mcpservers.org/servers/ali-saad-khan/versereel) and on PyPI.
 
 **[oauth-token-doctor](https://github.com/ali-saad-khan/oauth-token-doctor)**: a Claude Code skill and checker for Google OAuth refresh tokens that die after 7 days (`invalid_grant`): publish the app, re-authorize, move the token to your server.
