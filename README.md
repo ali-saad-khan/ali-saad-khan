@@ -9,6 +9,8 @@ I build full stack products: React and Next.js interfaces on secure backends: RE
 
 ## 🧰 Open source
 
+**[yt-preflight](https://github.com/ali-saad-khan/yt-preflight)**: a pre-upload linter for YouTube videos and Shorts. Checks the file (length, 9:16, loudness and true peak) and the metadata (title and tag limits, made-for-kids and synthetic flags, scheduling), for one video or a whole queue. Dependency-free CLI, MCP server and Claude Code skill; on [PyPI](https://pypi.org/project/yt-preflight/).
+
 **[quote-vetter](https://github.com/ali-saad-khan/quote-vetter)**: vet a quote or poem before you publish it. Public-domain check, known misattributions, a Wikiquote source check and a ready credit line, with an honest safe / review / avoid verdict. Dependency-free CLI, MCP server and Claude Code skill; on [PyPI](https://pypi.org/project/quote-vetter/).
 
 **[mcp-ship-check](https://github.com/ali-saad-khan/mcp-ship-check)**: a pre-flight checker for MCP servers. One command reports missing tool annotations, untested tools, packaging gaps, committed secrets and, with a live stdio handshake, how the real server behaves, plus the Glama build spec that works. Dependency-free CLI, MCP server and Claude Code skill; on [PyPI](https://pypi.org/project/mcp-ship-check/).
