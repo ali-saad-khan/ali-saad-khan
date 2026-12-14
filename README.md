@@ -125,6 +125,8 @@ Four original custom Shopify themes with bespoke Liquid sections, interactive co
 - [**shopify**](https://github.com/ali-saad-khan/shopify): four original custom Shopify storefronts
 - [**jamaat-tracker-app**](https://github.com/ali-saad-khan/jamaat-tracker-app): offline-first mobile app (React Native, Expo, TypeScript, SQLite) for tracking daily prayers, with prayer-time reminders, streaks, Urdu RTL and dark mode; signed Android APK on [Releases](https://github.com/ali-saad-khan/jamaat-tracker-app/releases/latest)
 - [**taskflow-fullstack**](https://github.com/ali-saad-khan/taskflow-fullstack): Laravel 12 API, React 19 web app and a React Native (Expo) Android app with an offline write queue; 66 mobile tests and a live-API contract check in CI; signed APK on [Releases](https://github.com/ali-saad-khan/taskflow-fullstack/releases/tag/mobile-v1.0.0)
+- [**gaming-zone-registration**](https://github.com/ali-saad-khan/gaming-zone-registration): QR registration portal (Next.js, TypeScript, Apps Script) that saves to a private Google Sheet, one email and one number per customer, with a WhatsApp one-time code and fake-number blocking; 99 tests
+- [**whatsapp-web-js-bridges**](https://github.com/ali-saad-khan/whatsapp-web-js-bridges): Node.js bridges around a linked WhatsApp Web session: a reply-capturing sender, scheduled anonymous polls and a paced one-time-code sender; unofficial API, so capped and documented
 
 ## 🛠 Stack
 
